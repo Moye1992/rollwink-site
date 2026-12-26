@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f7f8">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Rollwink · Privacy Policy</title>
+<script>
+  (() => {
+    const choice = new URLSearchParams(location.search).get('lang');
+    const zh = choice === 'zh' || (choice !== 'en' && /^zh/i.test(navigator.language));
+    document.documentElement.lang = zh ? 'zh-Hans' : 'en';
+    if (zh) document.title = 'Rollwink · 隐私政策';
+    document.addEventListener('DOMContentLoaded', () => {
+      const selected = zh ? 'zh' : 'en';
+      document.querySelector('.' + selected).setAttribute('aria-current', 'true');
+      if (choice === 'zh' || choice === 'en') {
+        for (const a of document.querySelectorAll('a[data-page]')) a.search = '?lang=' + selected;
+      }
+    });
+  })();
+</script>
+<style>
+:root{color-scheme:light;--ink:#151920;--quiet:#505763;--line:#ccd0d7;--paper:#f6f7f8;--blue:#153dc7;--lime:#edfa82;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html{font:100%/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial,sans-serif;color:var(--ink);background:var(--paper);-webkit-text-size-adjust:100%}
+html:lang(zh) [lang="en"],html:lang(en) [lang="zh-Hans"]{display:none}
+body{width:min(1024px,91%);margin:auto;padding:0 0 max(24px,env(safe-area-inset-bottom));overflow-wrap:break-word}
+a{color:var(--blue);text-underline-offset:.22em}
+a:focus-visible,summary:focus-visible{outline:3px solid #ec7436;outline-offset:3px;border-radius:5px}
+header,nav,.language,footer,.contact,.path,.badge,.action{display:flex;align-items:center}
+header,footer,.contact{justify-content:space-between;gap:16px}
+header{padding:19px 0}
+.brand{font-size:clamp(1.6rem,4vw,2rem);font-weight:950;letter-spacing:-.078em;line-height:1;font-style:italic;font-family:"Arial Black",Arial,-apple-system,sans-serif}
+header a,.action,footer a{text-decoration:none}
+nav{gap:clamp(18px,3vw,38px);font-weight:600;font-size:.95rem}
+nav>a{color:var(--quiet);line-height:44px}
+nav>a[aria-current],nav>a:hover,footer>a:hover{color:var(--blue);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.language{border-radius:25px;border:1px solid var(--line);padding:3px;gap:1px}
+.language a{font-size:.8rem;line-height:2.5;padding:0 13px;border-radius:23px;color:var(--quiet)}
+html:lang(zh) .zh,html:lang(en) .en{background:white;color:var(--blue);box-shadow:0 1px 4px #15316825}
+.hero{background:linear-gradient(118deg,#123ccc 34%,#264fcf 96%);color:white;position:relative;isolation:isolate;border-radius:26px;overflow:hidden;padding:clamp(26px,5vw,58px)}
+.badge,.path,.index,footer{font:600 .78rem/1.5 var(--mono);letter-spacing:.045em}
+.badge{gap:10px;text-transform:uppercase}
+.badge:before{content:"";width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px #ffffff20}
+h1,h2,p{margin:0}
+h1{font-weight:760;font-size:clamp(2.35rem,6vw,4.1rem);line-height:1.1;letter-spacing:-.055em;margin:22px 0 16px}
+html:lang(zh) h1{letter-spacing:-.035em}
+.hero p{font-size:clamp(1rem,2vw,1.13rem);max-width:53%;line-height:1.64;color:#f4f7ff}
+.hero svg{width:38%;max-height:96%;position:absolute;right:2%;top:50%;transform:translateY(-50%);z-index:-1}
+.path{margin-top:24px;color:var(--lime);gap:9px}
+.path a{color:inherit}
+.columns{display:grid;grid-template-columns:26% 1fr;gap:6%;padding:clamp(30px,5vw,50px) 3%}
+aside h2,.contact h2{font-size:clamp(1.36rem,3vw,1.66rem);letter-spacing:-.03em;line-height:1.35}
+aside p,.contact p{font-size:.95rem;margin-top:10px;color:var(--quiet)}
+.index{color:var(--blue);display:inline-block;font-weight:600;font-variant-numeric:tabular-nums}
+details,article{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary,article h2{font-weight:650;font-size:1.125rem;line-height:1.48;display:flex;gap:15px;align-items:baseline;padding:20px 0;letter-spacing:-.018em}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;color:var(--blue);font:400 1.3rem/1 var(--mono);align-self:center}
+details[open] summary:after{content:"−"}
+details[open] summary,summary:hover{color:var(--blue)}
+article h2,details[open] summary{padding-bottom:10px}
+details p,article p{color:#393f49;margin-left:32px;padding:0 0 14px}
+details p:last-child,article p:last-child{padding-bottom:24px}
+strong{color:var(--ink);font-weight:640}
+.contact{padding:clamp(22px,4vw,42px);background:white;border:1px solid #dce0e6;border-radius:20px;gap:24px}
+.contact div{max-width:60%}
+.action{font-size:1rem;background:var(--blue);color:white;white-space:nowrap;padding:13px 21px;gap:16px;border-radius:100px;font-weight:600}
+.action:hover{background:#052ca7}
+footer{padding:24px 2px 0;font-size:.78rem;color:var(--quiet);letter-spacing:0;flex-wrap:wrap}
+@media(max-width:740px){
+  .columns{grid-template-columns:1fr;gap:22px;padding-inline:2%}
+  aside p{margin-top:6px}
+  .contact{align-items:flex-start;flex-direction:column;gap:18px}
+  .contact div{max-width:100%}
+  .hero p{max-width:70%}
+  .hero svg{right:-4%;width:34%}
+}
+@media(max-width:560px){
+  header{display:grid;grid-template-columns:1fr auto;gap:7px;align-items:center;padding:14px 1% 8px}
+  nav{display:contents}
+  .language{grid-row:1;grid-column:2}
+  nav>a{font-size:.9rem;grid-row:2;width:max-content}
+  nav>a:nth-child(2){justify-self:end}
+  .hero{border-radius:20px;padding:26px 22px}
+  .hero p{max-width:none;font-size:.97rem}
+  .badge,.path{font-size:.72rem}
+  .hero svg{top:-4px;right:-4px;transform:none;width:88px}
+  h1{font-size:clamp(1.85rem,8vw,2.5rem);margin:38px 0 13px}
+  summary,article h2{font-size:1.05rem;gap:10px}
+  details p,article p{margin-left:0}
+  footer{gap:10px}
+  .action{font-size:.94rem;gap:10px;padding:13px 16px}
+}
+@media(max-width:360px){
+  .language a{padding-inline:9px}
+  .brand{font-size:1.4rem}
+  .action{font-size:.84rem}
+}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" data-page href="index.html" aria-label="Rollwink">rollwink.</a>
+  <nav>
+    <a data-page href="index.html"><span lang="zh-Hans">使用帮助</span><span lang="en">Support</span></a>
+    <a data-page href="privacy.html" aria-current="page"><span lang="zh-Hans">隐私政策</span><span lang="en">Privacy</span></a>
+    <div class="language">
+      <a class="zh" href="?lang=zh" hreflang="zh-Hans"><span lang="zh">中文</span></a>
+      <a class="en" href="?lang=en" hreflang="en"><span lang="en-US">English</span></a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="badge">Rollwink / Privacy</div>
+    <h1><span lang="zh-Hans">隐私政策</span><span lang="en">Privacy Policy</span></h1>
+    <p><span lang="zh-Hans">你的照片和手写留言由 iPhone 在本地处理。开发者无法查看你的 Rollwink 相册。</span><span lang="en">Your iPhone processes your prints and notes locally. The developer cannot see your Rollwink library.</span></p>
+    <div class="path"><span lang="zh-Hans">更新于 2026 年 12 月 27 日</span><span lang="en">Updated December 27, 2026</span></div>
+    <svg viewBox="0 0 348 264" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="film" x2=".6" y2="1"><stop stop-color="#11141a"/><stop offset=".5" stop-color="#34353a"/><stop offset="1" stop-color="#15161a"/></linearGradient>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6599e1"/><stop offset="1" stop-color="#f9ccad"/></linearGradient>
+      <linearGradient id="stock" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f2efe7"/></linearGradient>
+      <filter id="shadow" x="-48%" y="-50%" width="210%" height="220%"><feDropShadow dx="1" dy="10" stdDeviation="8" flood-color="#0b1648" flood-opacity=".35"/></filter>
+    </defs>
+    <g transform="translate(134 38) rotate(14 80 95)" filter="url(#shadow)">
+      <rect width="156" height="188" rx="4" fill="#ffdadb"/>
+      <path fill="url(#film)" d="M5 6h146v165H5z"/>
+      <path fill="none" d="M74 60q38-39 50-20t-24 65q52-31 35 4l-29 38m-13-26q31 0 47-6" stroke="#e7e6df" stroke-width="2.5" stroke-linecap="round"/>
+      <path stroke="#392c30" stroke-width="4" stroke-dasharray="3 2 1 2" d="M84 179h63"/>
+    </g>
+    <g transform="translate(48 24) rotate(-10 80 95)" filter="url(#shadow)">
+      <rect width="164" height="200" rx="4" fill="url(#stock)"/>
+      <rect x="10" y="11" width="144" height="144" fill="url(#sky)"/>
+      <circle cx="112" cy="70" r="21" fill="#fff9c7"/>
+      <path fill="#8b95a5" d="M10 93l17-10 18 4 10-6 34 12 26-6 19 8 20-3v21H10Z"/>
+      <path fill="#446483" d="M10 88l14 1 12-4 12 8 11-1 36 14H10Z"/>
+      <path fill="#397a9b" d="M10 103h144v52H10z"/>
+      <path fill="#d6dfcc" d="M84 104h52l-46 2 31 2-31 1 34 2-29 1 21 2-18 1 18 2-18 1 14 3-20-1-13-5 7-3-28-1 20-2-22-2z"/>
+      <path fill="#213b50" d="M10 153l24-15 15-1 7-8 20-2 3-7 9 2 6-7 26-3 12-11 22-4v58H10Z"/>
+      <path fill="none" stroke="#3060ab" stroke-width="2" stroke-linecap="round" d="M53 179q17-22 15-14t-6 17q27-25 17-10t5 7q9-7 5 0l20-5m-33 11 34-6"/>
+    </g>
+  </svg>
+  </section>
+  <div class="columns">
+    <aside><h2><span lang="zh-Hans">你的数据</span><span lang="en">Your data</span></h2><p><span lang="zh-Hans">适用于 Rollwink iPhone App 及本支持网站。</span><span lang="en">For the Rollwink iPhone app and this support website.</span></p></aside>
+    <div>
+      <article>
+        <h2><span class="index" aria-hidden="true">01</span><span lang="zh-Hans">照片、手写与设置</span><span lang="en">Photos, handwriting and settings</span></h2>
+        <p><span lang="zh-Hans">拍摄、滤镜处理、相纸显影、编辑和回看均在 iPhone 上完成。Rollwink 在本机保存静态照片、静音动态片段、拍摄时间、相纸和滤镜选择、揭片状态、编辑记录、收藏、手写笔迹和偏好设置，用于还原你的相纸和拍摄体验。</span><span lang="en">Rollwink captures, processes, develops, edits and replays prints on your iPhone. To reopen your prints and remember your choices, it stores still photos, silent clips, capture times, paper and filter choices, reveal status, edits, favorites, handwriting and settings on the device.</span></p>
+        <p><span lang="zh-Hans">回看功能只从 Rollwink 本机相册挑选往日照片。App 无需注册，没有广告、第三方统计或跨 App 跟踪，也不会把这些内容上传给开发者。</span><span lang="en">Revisit selects memories from the local Rollwink library. The app requires no account, contains no ads or third-party analytics, and does not track you across apps or send your prints to the developer.</span></p>
+      </article>
+      <article>
+        <h2><span class="index" aria-hidden="true">02</span><span lang="zh-Hans">相机与照片权限</span><span lang="en">Camera and Photos access</span></h2>
+        <p><span lang="zh-Hans">拍摄需要相机权限。每张完整实况照片包含约 3 秒的静音画面。Rollwink 不使用麦克风，也不请求定位权限。</span><span lang="en">Camera access is needed to take pictures. Each complete Live Photo includes about three seconds of silent motion. Rollwink does not use the microphone or request location access.</span></p>
+        <p><span lang="zh-Hans">保存到系统相册时，App 只请求添加权限，不浏览你的系统照片库。拒绝后仍可查看 App 内已有的相纸。你可随时在 iPhone「设置」的 Rollwink 页面更改权限。</span><span lang="en">When saving to Apple Photos, the app requests add-only access. It does not browse your Photos library. You can still view existing local prints if you decline. Change permissions at any time in iPhone Settings under Rollwink.</span></p>
+      </article>
+      <article>
+        <h2><span class="index" aria-hidden="true">03</span><span lang="zh-Hans">导出、分享和背面留言</span><span lang="en">Exports, sharing and the back of a print</span></h2>
+        <p><span lang="zh-Hans">正面的实况照片、静态图片和视频会呈现正面可见的文字、笔迹和日期，不包含背面的留言。只有在背面选择 <strong>Save back to Photos</strong> 并确认，才会将含笔迹的背面另存为图片。</span><span lang="en">Live Photo, still and video exports include any visible text, writing and date on the front. They leave out notes on the back. To save the back with its handwriting as a separate image, choose <strong>Save back to Photos</strong> on the back and confirm.</span></p>
+        <p><span lang="zh-Hans">你通过系统分享菜单选择的 App 或收件人将收到所选内容。请在分享前检查导出的画面。接收服务会按其自身的隐私政策处理副本。</span><span lang="en">When you share through the iOS share sheet, the app or recipient you select receives the chosen content. Review the exported image or video before sharing. The receiving service handles its copy under its own privacy policy.</span></p>
+      </article>
+      <article>
+        <h2><span class="index" aria-hidden="true">04</span><span lang="zh-Hans">删除和系统备份</span><span lang="en">Deletion and system backups</span></h2>
+        <p><span lang="zh-Hans">相纸保存在 App 内，直到你删除它或移除 App 数据。从 <strong>Prints</strong> 删除一张相纸，会一并移除该照片在 App 内的动态片段、编辑记录及背面笔迹。已保存到「照片」或分享出去的副本需单独管理。删除 App 前请先分别保存重要的正反面。</span><span lang="en">Prints stay in the app until you delete them or remove the app’s data. Deleting a print from <strong>Prints</strong> also removes its local motion clip, edits and notes. Manage copies already saved to Photos or shared elsewhere separately. Save both sides of important prints before deleting the app.</span></p>
+        <p><span lang="zh-Hans">Rollwink 没有自己的云端相册。根据系统设置，设备备份可能包含 App 数据。若已启用「iCloud 照片」，导出到系统相册的内容也可能同步到你的其他设备。你可以在 Apple 账户的 iCloud 设置中检查这两项。<a href="https://support.apple.com/zh-cn/108770">查看 Apple 的备份说明</a>。</span><span lang="en">Rollwink has no cloud library of its own. Device backups may include app data depending on your settings. If you use iCloud Photos, exports saved to Photos may sync across your devices. Review both options in the iCloud settings for your Apple Account. <a href="https://support.apple.com/en-us/108770">Learn what iCloud backs up</a>.</span></p>
+      </article>
+      <article>
+        <h2><span class="index" aria-hidden="true">05</span><span lang="zh-Hans">Apple 和买断权益</span><span lang="en">Apple and Lifetime purchases</span></h2>
+        <p><span lang="zh-Hans">Rollwink Lifetime 为一次性购买。Apple 通过 App Store 处理付款和恢复购买。App 使用 StoreKit 验证购买状态以解锁功能。开发者不会收到你的银行卡信息。使用原 Apple 账户恢复购买只恢复权益，无法找回本地相纸。<a href="https://www.apple.com/legal/privacy/data/en/app-store/">查看 Apple 的 App Store 隐私说明</a>。</span><span lang="en">Rollwink Lifetime is a one-time purchase. Apple processes purchases and restores through the App Store. The app uses StoreKit to verify entitlement and unlock features. The developer does not receive your card details. Restoring a purchase with the same Apple Account restores access to features only. <a href="https://www.apple.com/legal/privacy/data/en/app-store/">Read Apple’s App Store privacy notice</a>.</span></p>
+      </article>
+      <article>
+        <h2><span class="index" aria-hidden="true">06</span><span lang="zh-Hans">本网站和 GitHub Pages</span><span lang="en">This website and GitHub Pages</span></h2>
+        <p><span lang="zh-Hans">支持页和隐私页是托管在 GitHub Pages 的静态网页，无法访问 App 内的相纸。本站没有添加统计、广告或跟踪 Cookie。访问网页时，GitHub 会为安全目的记录访问者的 IP 地址。<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">查看 GitHub Pages 的数据收集说明</a>。</span><span lang="en">These static support and privacy pages are hosted on GitHub Pages and cannot access your Rollwink prints. We have added no analytics, ads or tracking cookies. GitHub logs visitors’ IP addresses for security when they visit a Pages site. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">Read about GitHub Pages data collection</a>.</span></p>
+      </article>
+      <article>
+        <h2><span class="index" aria-hidden="true">07</span><span lang="zh-Hans">邮件与隐私请求</span><span lang="en">Email and privacy requests</span></h2>
+        <p><span lang="zh-Hans">如果你主动发送支持邮件，开发者会收到你的邮箱地址、邮件正文及你选择发送的附件，仅用于处理和跟进你的问题。请只提供排查所需的信息，避免发送私人照片、密码或付款资料。</span><span lang="en">If you email support, the developer receives your address, message and any attachments you choose to send, and uses them to respond to and follow up on your request. Share only what is needed. Please leave out personal photos, passwords and payment details.</span></p>
+        <p><span lang="zh-Hans">你可通过下方邮箱申请删除往来邮件，或提出隐私问题。本政策如有变更，将在此页面更新并标注日期。</span><span lang="en">Use the address below to request deletion of correspondence or ask a privacy question. Changes to this policy will be posted here with an updated date.</span></p>
+      </article>
+    </div>
+  </div>
+  <section class="contact">
+    <div><h2><span lang="zh-Hans">联系开发者</span><span lang="en">Contact the developer</span></h2><p><span lang="zh-Hans">如有隐私问题或需要删除支持邮件，请发邮件联系。</span><span lang="en">Email us with a privacy question or a request to delete your support correspondence.</span></p></div>
+    <a class="action" href="mailto:reny1992@sina.com">reny1992@sina.com<span aria-hidden="true">↗</span></a>
+  </section>
+</main>
+<footer>
+  <span>© 2026 Rollwink</span>
+  <a data-page href="index.html"><span lang="zh-Hans">使用帮助</span><span lang="en">Support</span></a>
+</footer>
+</body>
+</html>
